@@ -1,5 +1,5 @@
 # Info Inicial
-* [Descripción Inicial](https://github.com/elkinming/Validator-Management-Wiki/wiki/Descripci%C3%B3n-y-Requerimientos-Iniciales)
+* [Descripción Inicial](Descripcion-Inicial)
 * [Requisitos Funcionales](Requisitos-Funcionales)
 * [Requisitos de Calidad](Requisitos-Calidad)
 * [Restricciones](Restricciones)
