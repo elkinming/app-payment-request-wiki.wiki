@@ -1,4 +1,4 @@
-# Descripción Inicial
+## Descripción Inicial
 
 Este proyecto busca ayudar en el proceso interno de solicitud de pagos de Automatic Group.
 
