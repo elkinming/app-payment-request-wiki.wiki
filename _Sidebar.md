@@ -10,8 +10,6 @@
 * [Vista de Despliegue](Vista-Despliegue)
 * [Vista de Información](Vista-Informacion)
 
-# Historias de Usuario
-* [Listado de Epicas](Listado-Epicas)
-* [Listado Detallado de HU](Listado-HU)
-
-# Planeación de Desarrollo
+# Listado de Actividades
+* [Listado de Actividades Epicas](Listado-Epicas)
+* [Listado Detallado de Actividades](Listado-HU)
