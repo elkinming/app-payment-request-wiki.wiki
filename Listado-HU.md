@@ -2,9 +2,9 @@
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
-| HU101: Diseño, construcción y navegación de paginas de Login y Home | 4h |
-| HU102: Apropiación y configuración del servicio de Auth0 | 4h |
-| HU103: Integración del inicio de sesión con el servicio de Auth0 | 6h |
+| HU101: **(DONE)** Diseño, construcción y navegación de paginas de Login y Home | 4h |
+| HU102: **(DONE)** Apropiación y configuración del servicio de Auth0 | 4h |
+| HU103: **(DONE)** Integración del inicio de sesión con el servicio de Auth0 | 6h |
 
 ## HU200 - Creación de Solicitud de Pago (36h)
 | HU | Estimado de Tiempo (Horas)| 
