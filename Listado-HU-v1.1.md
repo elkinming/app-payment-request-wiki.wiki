@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.1** (Total: 148h)
+# Listado Detallado de HU **v1.1** (Total: 192h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -6,7 +6,7 @@
 | HU102: **(DONE)** Apropiación y configuración del servicio de Auth0 | 4h |
 | HU103: **(DONE)** Integración del inicio de sesión con el servicio de Auth0 | 6h |
 
-## HU200 - Creación de Solicitud de Pago (36h)
+## HU200 - Creación de Solicitud de Pago (80h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | HU201: **(DONE)** Investigación y apropiación de API de QuickBooks | 8h |
