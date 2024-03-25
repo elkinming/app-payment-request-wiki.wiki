@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.1** (Total: 204h)
+# Listado Detallado de HU **v1.1** (Total: 199h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -6,7 +6,7 @@
 | HU102: **(DONE)** Apropiación y configuración del servicio de Auth0 | 4h |
 | HU103: **(DONE)** Integración del inicio de sesión con el servicio de Auth0 | 6h |
 
-## HU200 - Creación de Solicitud de Pago (92h)
+## HU200 - Creación de Solicitud de Pago (87h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | HU201: **(DONE)** Investigación y apropiación de API de QuickBooks | 8h |
@@ -17,16 +17,16 @@
 | HU203-AC3: **(DONE)** Creación de Endpoint para guardar una nueva solicitud de pago (Sin Datos Adjuntos)| 4h |
 | HU203-AC4: **(DONE)** Creación de Endpoint para guardar Archivos adjuntos en AWS s3 | 8h |
 | HU203-AC5: **(DONE)** Diseño y construccion de vista del formulario de solicitud de pagos en la interfaz grafica | 4h |
-| HU203-AC6: Creación de Endpoint para obtener la información de las categorias | 4h |
-| HU203-AC7: Creación de Endpoint para obtener la información de las sub categorias| 4h |
+| HU203-AC6: Creación de Endpoint para obtener la información de las categorias | 3h |
+| HU203-AC7: Creación de Endpoint para obtener la información de las sub categorias| 3h |
 | HU203-AC8: Integración de vista del formulario de solicitud de pagos con los endpoints de servicio| 6h |
 | _**HU204: Consulta de solicitudes registradas anteriormente**_ |  |
-| HU204-AC1: Creación de Endpoint para obtener el listado de solicitudes por rol y por usuario| 4h |
+| HU204-AC1: Creación de Endpoint para obtener el listado de solicitudes por rol y por usuario| 3h |
 | HU204-AC2: Diseño y construcción de vista de listado de solicitudes en la interfaz grafica | 6h |
 | HU204-AC3: Integración de vista del listado de solicitudes con los endpoints de servicio| 4h |
 | _**HU205: Detalles de solicitudes registradas anteriormente**_ |  |
-| HU205-AC1: Creación de Endpoint para obtener una solicitud de pago mediante el uuid de la solicitud | 4h |
-| HU205-AC2: Creación de Endpoint para obtener los archivos adjuntos mediante el uuid del archivo| 4h |
+| HU205-AC1: Creación de Endpoint para obtener una solicitud de pago mediante el uuid de la solicitud | 3h |
+| HU205-AC2: Creación de Endpoint para obtener los archivos adjuntos mediante el uuid del archivo| 3h |
 | HU205-AC3: Diseño y construcción de vista detalles de la solicitud y descarga de archivos adjuntos en la interfaz grafica | 6h |
 | HU205-AC4: Integración de vista del listado de solicitudes con los endpoints de servicio| 4h |
 | _**HU206: Envío de notificaciones de nuevas solicitudes vía email**_ | |
