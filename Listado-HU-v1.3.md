@@ -1,0 +1,59 @@
+# Listado Detallado de HU **v1.1** (Total: 209h)
+## HU100 - Inicio de Sesión (14h)
+| HU | Estimado de Tiempo (Horas)| 
+| ----- | :-----: |
+| HU101: **(DONE)** Diseño, construcción y navegación de paginas de Login y Home | 4h |
+| HU102: **(DONE)** Apropiación y configuración del servicio de Auth0 | 4h |
+| HU103: **(DONE)** Integración del inicio de sesión con el servicio de Auth0 | 6h |
+
+## HU200 - Creación de Solicitud de Pago (97h)
+| HU | Estimado de Tiempo (Horas)| 
+| ----- | :-----: |
+| HU201: **(DONE)** Investigación y apropiación de API de QuickBooks | 8h |
+| HU202: **(DONE)** Configuración y pruebas del sistema de AWS S3 para almacenamiento de archivos | 4h |
+| _**HU203: Registro de nuevas solicitudes de Pagos**_  |  |
+| HU203-AC1: **(DONE)** Creación de Endpoint para obtener la información (Rol) del usuario  | 4h |
+| HU203-AC2: **(DONE)** Creación de Endpoint para obtener la información de los vendors desde la DB local| 4h |
+| HU203-AC3: **(DONE)** Creación de Endpoint para guardar una nueva solicitud de pago (Sin Datos Adjuntos)| 4h |
+| HU203-AC4: **(DONE)** Creación de Endpoint para guardar Archivos adjuntos en AWS s3 | 8h |
+| HU203-AC5: **(DONE)** Diseño y construccion de vista del formulario de solicitud de pagos en la interfaz grafica | 4h |
+| HU203-AC6: **(DONE)** Creación de Endpoint para obtener la información de las categorias | 3h |
+| HU203-AC7: **(DONE)** Creación de Endpoint para obtener la información de las sub categorias| 3h |
+| HU203-AC8: **(DONE)** Integración de vista del formulario de solicitud de pagos con los endpoints de servicio| 6h |
+| _**HU204: Consulta de solicitudes registradas anteriormente**_ |  |
+| HU204-AC1: Creación de Endpoint para obtener el listado de solicitudes por rol y por usuario| 3h |
+| HU204-AC2: Diseño y construcción de vista de listado de solicitudes en la interfaz grafica | 6h |
+| HU204-AC3: Integración de vista del listado de solicitudes con los endpoints de servicio| 6h |
+| _**HU205: Detalles de solicitudes registradas anteriormente**_ |  |
+| HU205-AC1: Creación de Endpoint para obtener una solicitud de pago mediante el uuid de la solicitud | 3h |
+| HU205-AC2: Creación de Endpoint para obtener los archivos adjuntos mediante el uuid del archivo| 3h |
+| HU205-AC3: Diseño y construcción de vista detalles de la solicitud y descarga de archivos adjuntos en la interfaz grafica | 8h |
+| HU205-AC4: Integración de vista del listado de solicitudes con los endpoints de servicio| 8h |
+| _**HU206: Envío de notificaciones de nuevas solicitudes vía email**_ | |
+| HU206-AC1: Configuración del servicios de SES para el envio de emails | 2h |
+| HU206-AC2: Creación de modulo para el envio de emails en el servicio principal del Backend | 4h |
+| HU206-AC3: Modificación de Endpoint de guardado de nuevas solicitudes para agregar logica de envio de emails de acuerdo a la categoria| 6h |
+
+## HU300 - Aprobación de Solicitudes de Pago (22h)
+| HU | Estimado de Tiempo (Horas)| 
+| ----- | :-----: |
+| HU301: Sistema de Auto aprobaciones | 6h |
+| HU302: Envío de notificaciones de solicitudes aprobadas vía email | 4h |
+| HU303: Consulta de solicitudes aprobadas y pendientes de aprobación | 6h |
+| HU304: Aprobación de solicitudes pendientes | 6h |
+
+## HU400 - Procesamiento de Pagos (16h)
+| HU | Estimado de Tiempo (Horas)| 
+| ----- | :-----: |
+| HU401: Consulta de Solicitudes procesadas y pendientes de procesar | 6h |
+| HU402: Cambio de estado de solicitud a procesado | 6h | 
+| HU403: Envío de notificaciones de solicitudes procesadas vía email | 4h |
+
+## HU500 - Administración de la plataforma (60h)
+| HU | Estimado de Tiempo (Horas)| 
+| ----- | :-----: |
+| HU501: Consulta, creación, actualización y eliminación de usuarios en la plataforma | 12h |
+| HU502: Consulta, creación, actualización y eliminación de categorías en la plataforma | 12h |
+| HU503: Consulta, creación, actualización y eliminación de sub categorías en la plataforma | 12h |
+| HU504: Consulta, creación, actualización y eliminación de roles en la plataforma | 12h |
+| HU505: Consulta, creación, actualización y eliminación de reglas de aprobación en la plataforma | 12h |
