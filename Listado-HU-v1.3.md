@@ -28,7 +28,7 @@
 | HU205-AC1: Creación de Endpoint para obtener una solicitud de pago mediante el uuid de la solicitud | 3h |
 | HU205-AC2: Creación de Endpoint para obtener los archivos adjuntos mediante el uuid del archivo| 3h |
 | HU205-AC3: Diseño y construcción de vista detalles de la solicitud y descarga de archivos adjuntos en la interfaz grafica | 8h |
-| HU205-AC4: Integración de vista del listado de solicitudes con los endpoints de servicio| 8h |
+| HU205-AC4: Integración de vista de detalles de una solicitud con los endpoints de servicio| 8h |
 | _**HU206: Envío de notificaciones de nuevas solicitudes vía email**_ | |
 | HU206-AC1: Configuración del servicios de SES para el envio de emails | 2h |
 | HU206-AC2: Creación de modulo para el envio de emails en el servicio principal del Backend | 4h |
