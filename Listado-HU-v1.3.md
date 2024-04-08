@@ -21,9 +21,9 @@
 | HU203-AC7: **(DONE)** Creación de Endpoint para obtener la información de las sub categorias| 3h |
 | HU203-AC8: **(DONE)** Integración de vista del formulario de solicitud de pagos con los endpoints de servicio| 6h |
 | _**HU204: Consulta de solicitudes registradas anteriormente**_ |  |
-| HU204-AC1: Creación de Endpoint para obtener el listado de solicitudes por rol y por usuario| 3h |
-| HU204-AC2: Diseño y construcción de vista de listado de solicitudes en la interfaz grafica | 8h |
-| HU204-AC3: Integración de vista del listado de solicitudes con los endpoints de servicio| 8h |
+| HU204-AC1: **(DONE)** Creación de Endpoint para obtener el listado de solicitudes por rol y por usuario| 3h |
+| HU204-AC2: **(DONE)** Diseño y construcción de vista de listado de solicitudes en la interfaz grafica | 8h |
+| HU204-AC3: **(DONE)** Integración de vista del listado de solicitudes con los endpoints de servicio| 8h |
 | _**HU205: Detalles de solicitudes registradas anteriormente**_ |  |
 | HU205-AC1: Creación de Endpoint para obtener una solicitud de pago mediante el uuid de la solicitud | 3h |
 | HU205-AC2: Creación de Endpoint para obtener los archivos adjuntos mediante el uuid del archivo| 3h |
