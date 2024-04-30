@@ -17,3 +17,4 @@
 * [Listado Detallado de Actividades v1.2](Listado-HU-v1.2)
 * [Listado Detallado de Actividades v1.3](Listado-HU-v1.3)
 * [Listado Detallado de Actividades v1.4](Listado-HU-v1.4)
+* [Listado Detallado de Actividades v1.5](Listado-HU-v1.5)
