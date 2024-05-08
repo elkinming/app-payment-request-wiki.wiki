@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.5** (Total: 253h)
+# Listado Detallado de HU **v1.5** (Total: 259h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -46,25 +46,26 @@
 | HU603-AC2: **(DONE)** Definición del proceso de autenticación y diseño de interfaz | 2h |
 | HU603-AC3: **(DONE)** Construcción de la estructura de interfaz de autenticación | 4h |
 | HU603-AC4: **(DONE)** Lógica de autenticación y sincronización de datos | 8h |
-| HU603-AC5: Sistema de envió de notificaciones cuando se acerque el momento de re autenticarse | 4h |
+| HU603-AC5: **(DONE)** Sistema de envió de notificaciones cuando se acerque el momento de re autenticarse | 4h |
 | HU603-AC6: Ajustes de aplicación al sistema de Quickbooks de Automatic | 4h |
 
 
-## HU300 - Aprobación de Solicitudes de Pago (34h)
+## HU300 - Aprobación de Solicitudes de Pago (40h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | _**HU301: Consulta de solicitudes aprobadas y pendientes de aprobación**_ | |
-| HU301-AC1: Creación de la entidad de Approval_Rules en la DB | 1h |
-| HU301-AC2: Definición de regla por defecto para las solicitudes de pago | 1h |
-| HU301-AC3: Creación de vista en la DB con JOIN de Approval_Rules| 1h |
-| HU301-AC4: Creación de endpoint de consulta de solicitudes para traer aprobadas y no aprobadas dependiendo del rol y reglas de aprobación | 3h |
-| HU301-AC5: Agregar nuevo modulo en homepage para aprobación de solicitudes | 1h |
-| HU301-AC6: Refactor de frontend de acuerdo a los cambios en endpoint de solicitudes | 3h |
+| HU301-AC1: **(DONE)** Creación de la entidad de Approval_Rules en la DB | 1h |
+| HU301-AC2: **(DONE)** Definición de regla por defecto para las solicitudes de pago | 1h |
+| HU301-AC3: **(DONE)** Creación de vista en la DB con JOIN de Approval_Rules| 1h |
+| HU301-AC4: **(DONE)** Creación de endpoint de consulta de solicitudes para traer aprobadas y no aprobadas dependiendo del rol y reglas de aprobación | 3h |
+| HU301-AC5: **(NOT NEEDED)** Agregar nuevo modulo en homepage para aprobación de solicitudes | 1h |
+| HU301-AC6: **(DONE)** Refactor de frontend de acuerdo a los cambios en endpoint de solicitudes | 3h |
 | _**HU302: Aprobación de solicitudes pendientes**_ |  |
-| HU302-AC1: Crear la estructura del formulario adicional para registrar los datos de aprobación en la interfaz  | 3h |
-| HU302-AC2: Agregar lógica de visualización para el formulario de aprobación dependiendo del rol y estado de solicitud | 3h |
-| HU302-AC3: Crear endpoint para la actualización de solicitudes de pago | 3h |
-| HU302-AC4: Integrar la interfaz de aprobación con el endpoint de actualización de solicitud | 3h |
+| HU302-AC1: Crear lógica de selección de regla de aprobación  | 6h |
+| HU302-AC2: Crear la estructura del formulario adicional para registrar los datos de aprobación en la interfaz  | 3h |
+| HU302-AC3: Agregar lógica de visualización para el formulario de aprobación dependiendo del rol y estado de solicitud | 3h |
+| HU302-AC4: Crear endpoint para la actualización de solicitudes de pago | 3h |
+| HU302-AC5: Integrar la interfaz de aprobación con el endpoint de actualización de solicitud | 3h |
 | _**HU303: Envío de notificaciones de solicitudes aprobadas vía email**_ |  |
 | HU303-AC1: Creación de estructura del email de aprobación de solicitud | 2h |
 | HU303-AC2: Agregar logica de envio de email al endpoint de actualización de solicitud | 3h |
