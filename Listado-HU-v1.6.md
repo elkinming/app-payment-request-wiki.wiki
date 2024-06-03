@@ -80,13 +80,13 @@
 | ----- | :-----: |
 | HU401: **(DONE)** Consulta de Solicitudes procesadas y pendientes de procesar | 6h |
 | _**HU402: Cambio de estado de solicitud a procesado**_ |  | 
-| HU402-AC1: **(DONE)** Crear la estructura del formulario adicional para registrar los datos de procesamiento de pago en la interfaz  | 3h |
-| HU402-AC2: **(DONE)** Agregar lógica de visualización para el formulario de procesamiento dependiendo del rol y estado de solicitud | 3h |
-| HU402-AC3: **(DONE)** Crear endpoint para la actualización de solicitudes de pago con los datos de procesamiento | 3h |
-| HU402-AC4: **(DONE)** Integrar la interfaz de procesamiento con el endpoint de procesar solicitud | 3h |
+| HU402-AC1: Crear la estructura del formulario adicional para registrar los datos de procesamiento de pago en la interfaz  | 3h |
+| HU402-AC2: Agregar lógica de visualización para el formulario de procesamiento dependiendo del rol y estado de solicitud | 3h |
+| HU402-AC3: Crear endpoint para la actualización de solicitudes de pago con los datos de procesamiento | 3h |
+| HU402-AC4: Integrar la interfaz de procesamiento con el endpoint de procesar solicitud | 3h |
 | HU403: Envío de notificaciones de solicitudes procesadas vía email |  |
-| HU403-AC1: **(DONE)** Creación de estructura del email de procesamiento de solicitud | 2h |
-| HU403-AC2: **(DONE)** Agregar lógica de envío de email al endpoint de procesar solicitud | 3h |
+| HU403-AC1: Creación de estructura del email de procesamiento de solicitud | 2h |
+| HU403-AC2: Agregar lógica de envío de email al endpoint de procesar solicitud | 3h |
 
 ## HU500 - Administración de la plataforma (60h)
 | HU | Estimado de Tiempo (Horas)| 
