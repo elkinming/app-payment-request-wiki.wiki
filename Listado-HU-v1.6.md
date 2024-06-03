@@ -84,7 +84,7 @@
 | HU402-AC2: Agregar lógica de visualización para el formulario de procesamiento dependiendo del rol y estado de solicitud | 3h |
 | HU402-AC3: Crear endpoint para la actualización de solicitudes de pago con los datos de procesamiento | 3h |
 | HU402-AC4: Integrar la interfaz de procesamiento con el endpoint de procesar solicitud | 3h |
-| HU403: Envío de notificaciones de solicitudes procesadas vía email |  |
+| _**HU403: Envío de notificaciones de solicitudes procesadas vía email**_ |  |
 | HU403-AC1: Creación de estructura del email de procesamiento de solicitud | 2h |
 | HU403-AC2: Agregar lógica de envío de email al endpoint de procesar solicitud | 3h |
 
