@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.6** (Total: 266h)
+# Listado Detallado de HU **v1.6** (Total: 296h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -80,13 +80,26 @@
 | ----- | :-----: |
 | HU401: **(DONE)** Consulta de Solicitudes procesadas y pendientes de procesar | 6h |
 | _**HU402: Cambio de estado de solicitud a procesado**_ |  | 
-| HU402-AC1: Crear la estructura del formulario adicional para registrar los datos de procesamiento de pago en la interfaz  | 3h |
-| HU402-AC2: Agregar lógica de visualización para el formulario de procesamiento dependiendo del rol y estado de solicitud | 3h |
-| HU402-AC3: Crear endpoint para la actualización de solicitudes de pago con los datos de procesamiento | 3h |
-| HU402-AC4: Integrar la interfaz de procesamiento con el endpoint de procesar solicitud | 3h |
+| HU402-AC1: **(DONE)** Crear la estructura del formulario adicional para registrar los datos de procesamiento de pago en la interfaz  | 3h |
+| HU402-AC2: **(DONE)** Agregar lógica de visualización para el formulario de procesamiento dependiendo del rol y estado de solicitud | 3h |
+| HU402-AC3: **(DONE)** Crear endpoint para la actualización de solicitudes de pago con los datos de procesamiento | 3h |
+| HU402-AC4: **(DONE)** Integrar la interfaz de procesamiento con el endpoint de procesar solicitud | 3h |
 | _**HU403: Envío de notificaciones de solicitudes procesadas vía email**_ |  |
-| HU403-AC1: Creación de estructura del email de procesamiento de solicitud | 2h |
-| HU403-AC2: Agregar lógica de envío de email al endpoint de procesar solicitud | 3h |
+| HU403-AC1: **(DONE)** Creación de estructura del email de procesamiento de solicitud | 2h |
+| HU403-AC2: **(DONE)** Agregar lógica de envío de email al endpoint de procesar solicitud | 3h |
+
+## HU700 - Actualización de solicitudes de pago (30h)
+| HU | Estimado de Tiempo (Horas)| 
+| ----- | :-----: |
+| _**HU701: Actualización de información general en la solicitud de pago**_ |  |
+| HU701-AC1: Creación de endpoint para la actualización de información de solicitud de pago | 3h |
+| HU701-AC2: Diseñar la estructura de la vista para la actualización de información general | 3h |
+| HU701-AC3: Integrar la funcion de actualización en la vista con el backend | 4h |
+| _**HU702: Actualización de la información en la aprobación de una solicitud de pago**_ |  |
+| HU702-AC1: Agregar botón de "revisar" en el proceso de solicitud, Modificar endpoint para agregar un nuevo estado de "REVISAR INFORMACION" | 4h |
+| HU702-AC2: Diseñar la estructura de la vista para la actualización de información de aprobación | 3h |
+| _**HU703: Actualización de la información de procesamiento de pago de una solicitud de pago**_ |  |
+| HU701-AC2: Diseñar la estructura de la vista para la actualización de información de pago | 3h |
 
 ## HU500 - Administración de la plataforma (60h)
 | HU | Estimado de Tiempo (Horas)| 
