@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.6** (Total: 296h)
+# Listado Detallado de HU **v1.6** (Total: 285h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -88,7 +88,7 @@
 | HU403-AC1: **(DONE)** Creación de estructura del email de procesamiento de solicitud | 2h |
 | HU403-AC2: **(DONE)** Agregar lógica de envío de email al endpoint de procesar solicitud | 3h |
 
-## HU700 - Actualización de solicitudes de pago (30h)
+## HU700 - Actualización de solicitudes de pago (19h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | _**HU701: Actualización de información general en la solicitud de pago**_ |  |
