@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.6** (Total: 285h)
+# Listado Detallado de HU **v1.6** (Total: 318h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -70,8 +70,8 @@
 | HU303-AC1: **(DONE)** Creación de estructura del email de aprobación de solicitud | 2h |
 | HU303-AC2: **(DONE)** Agregar lógica de envío de email al endpoint de actualización de solicitud | 3h |
 | _**HU304: Sistema de Auto aprobaciones**_ |  |
-| HU304-AC1: Creación de modulo de auto aprobaciones | 4h |
-| HU304-AC1: Agregar logica al endpoint de creación de solicitudes para hacer revisión de autoaprobación | 3h |
+| HU304-AC1: **(DONE)** Creación de modulo de auto aprobaciones | 4h |
+| HU304-AC1: **(DONE)** Agregar logica al endpoint de creación de solicitudes para hacer revisión de autoaprobación | 3h |
 
 
 
@@ -92,20 +92,46 @@
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | _**HU701: Actualización de información general en la solicitud de pago**_ |  |
-| HU701-AC1: Creación de endpoint para la actualización de información de solicitud de pago | 3h |
-| HU701-AC2: Diseñar la estructura de la vista para la actualización de información general | 3h |
-| HU701-AC3: Integrar la funcion de actualización en la vista con el backend | 4h |
+| HU701-AC1: **(DONE)** Creación de endpoint para la actualización de información de solicitud de pago | 3h |
+| HU701-AC2: **(DONE)** Diseñar la estructura de la vista para la actualización de información general | 3h |
+| HU701-AC3: **(DONE)** Integrar la funcion de actualización en la vista con el backend | 4h |
 | _**HU702: Actualización de la información en la aprobación de una solicitud de pago**_ |  |
-| HU702-AC1: Agregar botón de "revisar" en el proceso de solicitud, Modificar endpoint para agregar un nuevo estado de "REVISAR INFORMACION" | 4h |
-| HU702-AC2: Diseñar la estructura de la vista para la actualización de información de aprobación | 3h |
+| HU702-AC1: **(DONE)** Agregar botón de "revisar" en el proceso de solicitud, Modificar endpoint para agregar un nuevo estado de "REVISAR INFORMACION" | 4h |
+| HU702-AC2: **(DONE)** Diseñar la estructura de la vista para la actualización de información de aprobación | 3h |
 | _**HU703: Actualización de la información de procesamiento de pago de una solicitud de pago**_ |  |
-| HU701-AC2: Diseñar la estructura de la vista para la actualización de información de pago | 3h |
+| HU701-AC2: **(DONE)** Diseñar la estructura de la vista para la actualización de información de pago | 3h |
 
-## HU500 - Administración de la plataforma (60h)
+## HU500 - Administración de la plataforma (93h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
-| HU501: Consulta, creación, actualización y eliminación de usuarios en la plataforma | 12h |
-| HU502: Consulta, creación, actualización y eliminación de categorías en la plataforma | 12h |
-| HU503: Consulta, creación, actualización y eliminación de sub categorías en la plataforma | 12h |
-| HU504: Consulta, creación, actualización y eliminación de roles en la plataforma | 12h |
-| HU505: Consulta, creación, actualización y eliminación de reglas de aprobación en la plataforma | 12h |
+| _**HU501: Consulta, creación, actualización y eliminación de usuarios en la plataforma**_ | |
+| HU501-AC1: Crear endpoint para obtener el listado de usuarios en el sistema | 3h |
+| HU501-AC2: Crear estructura de la vista visualizar el listado de usuarios del sistema | 3h |
+| HU501-AC3: Realizar la integración de la vista del listado de usuarios con el backend | 3h |
+| HU501-AC4: Crear endpoint para obtener los detalles de un usuario del sistema | 3h |
+| HU501-AC5: Crear estructura de la vista visualizar los detalles de usuario | 3h |
+| HU501-AC6: Realizar la integración de la vista de de detalles de usuario con el backend | 3h |
+| _**HU502: Consulta, creación, actualización y eliminación de categorías en la plataforma**_ |  |
+| HU502-AC1: Crear endpoint para obtener el listado de categorias en el sistema | 3h |
+| HU502-AC2: Crear estructura de la vista de listado de categorias del sistema | 3h |
+| HU502-AC3: Crear endpoints CRUD para categorias | 6h |
+| HU502-AC4: Agregar funcionalidades de CRUD para la vista de listado de categorias | 6h |
+| _**HU503: Consulta, creación, actualización y eliminación de sub categorías en la plataforma**_ |  |
+| HU503-AC1: Crear endpoint para obtener el listado de subcategorias en el sistema dependiendo de la categoria | 3h |
+| HU503-AC2: Crear estructura de la vista de listado de subcategorias del sistema | 3h |
+| HU503-AC3: Crear endpoints CRUD para subcategorias | 6h |
+| HU503-AC4: Agregar funcionalidades de CRUD para la vista de listado de subcategorias | 6h |
+| _**HU504: Consulta, creación, actualización y eliminación de Departamentos en la plataforma**_ |  |
+| HU504-AC1: Crear endpoint para obtener el listado de departamentos | 3h |
+| HU504-AC2: Crear estructura de la vista del listado de departamentos | 3h |
+| HU504-AC3: Crear endpoints CRUD para departamentos | 6h |
+| HU504-AC4: Agregar funcionalidades CRUD a la vista de listado de departamentos | 6h |
+| HU504-AC5: Crear endpoints para visualizar y actualizar relaciones de departamentos con categorias | 4h |
+| HU504-AC6: Crear estructura de la vista para visualizar y actualizar relaciones departamentos - categorias  | 3h |
+| HU504-AC7: Integrar vista para visualizar y actualizar relaciones departamentos - categorias con backend  | 3h |
+| _**HU505: Consulta, creación, actualización y eliminación de reglas de aprobación en la plataforma**_ | |
+| HU505-AC1: Crear endpoint de listado de reglas | 3h |
+| HU505-AC2: Crear estructura de vista de listado de reglas | 3h |
+| HU505-AC3: integrar vista de listado de reglas con backend | 3h |
+| HU505-AC4: Crear endpoint CRUD para reglas | 6h |
+| HU505-AC5: Agregar funcionalidad CRUD para reglas | 6h |
