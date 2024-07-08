@@ -105,12 +105,12 @@
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | _**HU501: Consulta, creación, actualización y eliminación de usuarios en la plataforma**_ | |
-| HU501-AC1: Crear endpoint para obtener el listado de usuarios en el sistema | 3h |
-| HU501-AC2: Crear estructura de la vista visualizar el listado de usuarios del sistema | 3h |
-| HU501-AC3: Realizar la integración de la vista del listado de usuarios con el backend | 3h |
-| HU501-AC4: Crear endpoint para obtener los detalles de un usuario del sistema | 3h |
-| HU501-AC5: Crear estructura de la vista visualizar los detalles de usuario | 3h |
-| HU501-AC6: Realizar la integración de la vista de de detalles de usuario con el backend | 3h |
+| HU501-AC1: **(DONE)** Crear endpoint para obtener el listado de usuarios en el sistema | 3h |
+| HU501-AC2: **(DONE)** Crear estructura de la vista visualizar el listado de usuarios del sistema | 3h |
+| HU501-AC3: **(DONE)** Realizar la integración de la vista del listado de usuarios con el backend | 3h |
+| HU501-AC4: **(DONE)** Crear endpoint para obtener los detalles de un usuario del sistema | 3h |
+| HU501-AC5: **(DONE)** Crear estructura de la vista visualizar los detalles de usuario | 3h |
+| HU501-AC6: **(DONE)** Realizar la integración de la vista de de detalles de usuario con el backend | 3h |
 | _**HU502: Consulta, creación, actualización y eliminación de categorías en la plataforma**_ |  |
 | HU502-AC1: Crear endpoint para obtener el listado de categorias en el sistema | 3h |
 | HU502-AC2: Crear estructura de la vista de listado de categorias del sistema | 3h |
