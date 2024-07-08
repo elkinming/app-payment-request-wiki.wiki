@@ -47,7 +47,7 @@
 | HU603-AC3: **(DONE)** Construcción de la estructura de interfaz de autenticación | 4h |
 | HU603-AC4: **(DONE)** Lógica de autenticación y sincronización de datos | 8h |
 | HU603-AC5: **(DONE)** Sistema de envió de notificaciones cuando se acerque el momento de re autenticarse | 4h |
-| HU603-AC6: Ajustes de aplicación al sistema de Quickbooks de Automatic | 4h |
+| HU603-AC6: **(DONE)** Ajustes de aplicación al sistema de Quickbooks de Automatic | 4h |
 
 
 ## HU300 - Aprobación de Solicitudes de Pago (40h)
