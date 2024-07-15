@@ -130,8 +130,8 @@
 | HU504-AC6: Crear estructura de la vista para visualizar y actualizar relaciones departamentos - categorias  | 3h |
 | HU504-AC7: Integrar vista para visualizar y actualizar relaciones departamentos - categorias con backend  | 3h |
 | _**HU505: Consulta, creación, actualización y eliminación de reglas de aprobación en la plataforma**_ | |
-| HU505-AC1: Crear endpoint de listado de reglas | 3h |
-| HU505-AC2: Crear estructura de vista de listado de reglas | 3h |
-| HU505-AC3: integrar vista de listado de reglas con backend | 3h |
+| HU505-AC1: **(DONE)** Crear endpoint de listado de reglas | 3h |
+| HU505-AC2: **(DONE)** Crear estructura de vista de listado de reglas | 3h |
+| HU505-AC3: **(DONE)** integrar vista de listado de reglas con backend | 3h |
 | HU505-AC4: Crear endpoint CRUD para reglas | 6h |
 | HU505-AC5: Agregar funcionalidad CRUD para reglas | 6h |
