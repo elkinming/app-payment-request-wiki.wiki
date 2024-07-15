@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.6** (Total: 318h)
+# Listado Detallado de HU **v1.6** (Total: 324h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -101,7 +101,7 @@
 | _**HU703: Actualización de la información de procesamiento de pago de una solicitud de pago**_ |  |
 | HU701-AC2: **(DONE)** Diseñar la estructura de la vista para la actualización de información de pago | 3h |
 
-## HU500 - Administración de la plataforma (93h)
+## HU500 - Administración de la plataforma (99h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
 | _**HU501: Consulta, creación, actualización y eliminación de usuarios en la plataforma**_ | |
