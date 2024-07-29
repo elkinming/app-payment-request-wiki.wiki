@@ -133,9 +133,9 @@
 | HU505-AC1: **(DONE)** Crear endpoint de listado de reglas | 3h |
 | HU505-AC2: **(DONE)** Crear estructura de vista de listado de reglas | 3h |
 | HU505-AC3: **(DONE)** integrar vista de listado de reglas con backend | 3h |
-| HU505-AC4: Crear endpoint para Crear Reglas | 3h |
-| HU505-AC5: Crear estructura del formulario de creación de reglas | 3h |
-| HU505-AC6: Integrar el formulario de creación de reglas con el Backend | 3h |
-| HU505-AC7: Crear endpoint para Actualizar Reglas | 3h |
-| HU505-AC8: Agregar lógica al formulario de creación de reglas para soportar actualizaciones | 3h |
-| HU505-AC9: Integrar la nueva lógica de actualización de reglas con el Backend | 3h |
+| HU505-AC4: **(DONE)** Crear endpoint para Crear Reglas | 3h |
+| HU505-AC5: **(DONE)** Crear estructura del formulario de creación de reglas | 3h |
+| HU505-AC6: **(DONE)** Integrar el formulario de creación de reglas con el Backend | 3h |
+| HU505-AC7: **(DONE)** Crear endpoint para Actualizar Reglas | 3h |
+| HU505-AC8: **(DONE)** Agregar lógica al formulario de creación de reglas para soportar actualizaciones | 3h |
+| HU505-AC9: **(DONE)** Integrar la nueva lógica de actualización de reglas con el Backend | 3h |
