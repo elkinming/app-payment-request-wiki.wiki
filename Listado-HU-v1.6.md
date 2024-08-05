@@ -117,10 +117,10 @@
 | HU502-AC3: Crear endpoints CRUD para categorias | 6h |
 | HU502-AC4: Agregar funcionalidades de CRUD para la vista de listado de categorias | 6h |
 | _**HU503: Consulta, creación, actualización y eliminación de sub categorías en la plataforma**_ |  |
-| HU503-AC1: Crear endpoint para obtener el listado de subcategorias en el sistema dependiendo de la categoria | 3h |
-| HU503-AC2: Crear estructura de la vista de listado de subcategorias del sistema | 3h |
-| HU503-AC3: Crear endpoints CRUD para subcategorias | 6h |
-| HU503-AC4: Agregar funcionalidades de CRUD para la vista de listado de subcategorias | 6h |
+| HU503-AC1: **(DONE)** Crear endpoint para obtener el listado de subcategorias en el sistema dependiendo de la categoria | 3h |
+| HU503-AC2: **(DONE)** Crear estructura de la vista de listado de subcategorias del sistema | 3h |
+| HU503-AC3: **(DONE)** Crear endpoints CRUD para subcategorias | 6h |
+| HU503-AC4: **(DONE)** Agregar funcionalidades de CRUD para la vista de listado de subcategorias | 6h |
 | _**HU504: Consulta, creación, actualización y eliminación de Departamentos en la plataforma**_ |  |
 | HU504-AC1: Crear endpoint para obtener el listado de departamentos | 3h |
 | HU504-AC2: Crear estructura de la vista del listado de departamentos | 3h |
