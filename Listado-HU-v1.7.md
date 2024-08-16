@@ -88,11 +88,11 @@
 | HU403-AC1: **(DONE)** Creación de estructura del email de procesamiento de solicitud | 2h |
 | HU403-AC2: **(DONE)** Agregar lógica de envío de email al endpoint de procesar solicitud | 3h |
 | _**HU404: Formulario para agregar la información del pago realizado**_ |  |
-| HU404-AC1: Modificar la estructura de datos para agregar el nuevo flag de "is_payment_processed" | 1h |
-| HU404-AC2: Crear endpoint para actualizar PR con información del pago procesado | 2h |
-| HU404-AC3: Crear estructura del formulario para agregar la información del pago procesado | 3h |
-| HU404-AC4: Integrar el nuevo formulario con el endpoint de actualización de PR | 3h |
-| HU404-AC5: Modificar los filtros de estado para agregar los nuevos estados | 2h |
+| HU404-AC1: **(DONE)** Modificar la estructura de datos para agregar el nuevo flag de "is_payment_processed" | 1h |
+| HU404-AC2: **(DONE)** Crear endpoint para actualizar PR con información del pago procesado | 2h |
+| HU404-AC3: **(DONE)** Crear estructura del formulario para agregar la información del pago procesado | 3h |
+| HU404-AC4: **(DONE)** Integrar el nuevo formulario con el endpoint de actualización de PR | 3h |
+| HU404-AC5: **(DONE)** Modificar los filtros de estado para agregar los nuevos estados | 2h |
 
 
 ## HU700 - Actualización de solicitudes de pago (19h)
@@ -119,10 +119,10 @@
 | HU501-AC5: **(DONE)** Crear estructura de la vista visualizar los detalles de usuario | 3h |
 | HU501-AC6: **(DONE)** Realizar la integración de la vista de de detalles de usuario con el backend | 3h |
 | _**HU502: Consulta, creación, actualización y eliminación de categorías en la plataforma**_ |  |
-| HU502-AC1: Crear endpoint para obtener el listado de categorias en el sistema | 3h |
-| HU502-AC2: Crear estructura de la vista de listado de categorias del sistema | 3h |
-| HU502-AC3: Crear endpoints CRUD para categorias | 6h |
-| HU502-AC4: Agregar funcionalidades de CRUD para la vista de listado de categorias | 6h |
+| HU502-AC1: **(DONE)** Crear endpoint para obtener el listado de categorias en el sistema | 3h |
+| HU502-AC2: **(DONE)** Crear estructura de la vista de listado de categorias del sistema | 3h |
+| HU502-AC3: **(DONE)** Crear endpoints CRUD para categorias | 6h |
+| HU502-AC4: **(DONE)** Agregar funcionalidades de CRUD para la vista de listado de categorias | 6h |
 | _**HU503: Consulta, creación, actualización y eliminación de sub categorías en la plataforma**_ |  |
 | HU503-AC1: **(DONE)** Crear endpoint para obtener el listado de subcategorias en el sistema dependiendo de la categoria | 3h |
 | HU503-AC2: **(DONE)** Crear estructura de la vista de listado de subcategorias del sistema | 3h |
