@@ -1,4 +1,4 @@
-# Listado Detallado de HU **v1.6** (Total: 335h)
+# Listado Detallado de HU **v1.7** (Total: 335h)
 ## HU100 - Inicio de Sesión (14h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
