@@ -129,13 +129,16 @@
 | HU503-AC3: **(DONE)** Crear endpoints CRUD para subcategorias | 6h |
 | HU503-AC4: **(DONE)** Agregar funcionalidades de CRUD para la vista de listado de subcategorias | 6h |
 | _**HU504: Consulta, creación, actualización y eliminación de Departamentos en la plataforma**_ |  |
-| HU504-AC1: Crear endpoint para obtener el listado de departamentos | 3h |
-| HU504-AC2: Crear estructura de la vista del listado de departamentos | 3h |
-| HU504-AC3: Crear endpoints CRUD para departamentos | 6h |
-| HU504-AC4: Agregar funcionalidades CRUD a la vista de listado de departamentos | 6h |
-| HU504-AC5: Crear endpoints para visualizar y actualizar relaciones de departamentos con categorias | 4h |
-| HU504-AC6: Crear estructura de la vista para visualizar y actualizar relaciones departamentos - categorias  | 3h |
-| HU504-AC7: Integrar vista para visualizar y actualizar relaciones departamentos - categorias con backend  | 3h |
+| HU504-AC1: **(DONE)** Crear endpoint para obtener el listado de departamentos | 3h |
+| HU504-AC2: **(DONE)** Crear estructura de la vista del listado de departamentos | 3h |
+| HU504-AC3: **(DONE)** Crear endpoints CRUD para departamentos | 6h |
+| HU504-AC4: **(DONE)** Agregar funcionalidades CRUD a la vista de listado de departamentos | 6h |
+| HU504-AC5: **(DONE)** Crear endpoints para visualizar y actualizar relaciones de departamentos con categorias | 4h |
+| HU504-AC6: **(DONE)** Crear estructura de la vista para visualizar y actualizar relaciones departamentos - categorias  | 3h |
+| HU504-AC7: **(DONE)** Integrar vista para visualizar y actualizar relaciones departamentos - categorias con backend  | 3h |
+| HU504-AC8: Crear endpoints para visualizar y actualizar relaciones de categorías con subcategorías | 4h |
+| HU504-AC9: Crear estructura de la vista para visualizar y actualizar relaciones categorías - subcategorías  | 3h |
+| HU504-AC10: Integrar vista para visualizar y actualizar relaciones categorías - subcategorías con backend  | 3h |
 | _**HU505: Consulta, creación, actualización y eliminación de reglas de aprobación en la plataforma**_ | |
 | HU505-AC1: **(DONE)** Crear endpoint de listado de reglas | 3h |
 | HU505-AC2: **(DONE)** Crear estructura de vista de listado de reglas | 3h |
